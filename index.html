@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://telegram.org; connect-src https://api.newuzbekistan.hero.study; style-src 'self'; img-src 'self' data:; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Campus Desk</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script defer src="telegram.js"></script>
+  <script defer src="demo.js"></script>
+  <script defer src="classroom.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="shell" id="shell" hidden>
+    <header class="topbar">
+      <button class="brand" data-go="today" aria-label="Campus Desk home">
+        <span class="brand-mark" data-icon="campus"></span>
+        <span>Campus Desk</span>
+      </button>
+      <div class="top-actions">
+        <span id="demo-label" class="demo-label" hidden>Demo</span>
+        <button class="icon-button bell" data-go="notifications" aria-label="Notifications" data-icon="bell"></button>
+        <button class="avatar" data-go="more" aria-label="Account" id="account-avatar">CD</button>
+      </div>
+    </header>
+    <main id="content" tabindex="-1"></main>
+    <nav class="tabbar" aria-label="Main navigation">
+      <button data-go="today"><span data-icon="home"></span>Dashboard</button>
+      <button data-go="schedule"><span data-icon="calendar"></span>Schedule</button>
+      <button data-go="scan"><span data-icon="scan"></span>Scan</button>
+      <button data-go="grades"><span data-icon="grade"></span>Grades</button>
+      <button data-go="more"><span data-icon="menu"></span>More</button>
+    </nav>
+  </div>
+  <main id="login-screen" class="login-screen" hidden></main>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript>Campus Desk requires JavaScript.</noscript>
+</body>
+</html>
